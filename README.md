@@ -17,11 +17,7 @@ By leveraging multi-modal modeling, paired with robust training and optimization
 To run multi-input-models-ocr locally, you need to configure a Python environment with the following dependencies. Ensure you have a compatible CUDA-enabled GPU for optimal performance.
 
 **1. Install Core Requirements**
-Install the necessary machine learning and UI libraries by running `pip install -r requirements.txt`.
 
-The script was written with practical examples in mind. To use this feature place .pdf pages within an examples/ folder with the labels `1.jpg`, `2.jpg`, `3.jpg` and `4.jpg`.
-
-I am currently working on either changing example type or getting my hands on good examples
 
 ### **Usage**
 
